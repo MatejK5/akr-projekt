@@ -1,0 +1,13 @@
+# Citlive subory - nenahravat na verejny GitHub
+data/*.key
+data/users.json
+data/users.sig
+data/records.json
+backups/
+logs.txt
+security_alerts.txt
+
+# Python
+__pycache__/
+*.pyc
+.DS_Store
